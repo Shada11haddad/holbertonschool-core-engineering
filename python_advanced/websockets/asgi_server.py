@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ASGI application serving an HTML page and a WebSocket echo endpoint via Starlette.
+ASGI application with an HTML page and a WebSocket echo endpoint.
 """
 from starlette.applications import Starlette
 from starlette.responses import HTMLResponse
